@@ -1,0 +1,62 @@
+name: dimi
+description: "Dimi"
+# The following line prevents the package from being accidentally published to
+# pub.dev using `flutter pub publish`. This is preferred for private packages.
+publish_to: 'none' # Remove this line if you wish to publish to pub.dev
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.7.0-188.0.dev
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  cupertino_icons: ^1.0.8
+  get: ^4.6.6
+  badges: ^3.1.2
+  freezed_annotation: ^2.4.1
+  freezed: ^2.4.7
+  json_annotation: ^4.9.0
+  flutter_native_splash: ^2.4.3
+  flutter_svg: ^2.0.16
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  flutter_lints: ^5.0.0
+  build_runner: ^2.4.13
+  json_serializable: ^6.9.0
+
+flutter:
+
+  uses-material-design: true
+
+  assets:
+    - assets/images/
+    - assets/icons/
+
+  fonts:
+    - family: Quicksand
+      fonts:
+        - asset: assets/fonts/Quicksand-Bold.ttf
+          weight: 900
+        - asset: assets/fonts/Quicksand-SemiBold.ttf
+          weight: 700
+        - asset: assets/fonts/Quicksand-Medium.ttf
+          weight: 600
+        - asset: assets/fonts/Quicksand-SemiBold.ttf
+          weight: 500
+        - asset: assets/fonts/Quicksand-VariableFont_wght.ttf
+          weight: 400
+        - asset: assets/fonts/Quicksand-Regular.ttf
+          weight: 300
+        - asset: assets/fonts/Quicksand-Light.ttf
+          weight: 100
+
+flutter_native_splash:
+  color: "#FFFFFF" # Цвет фона
+  image: assets/images/launch_logo.png # Путь к вашему логотипу
+  android: true
+  ios: true
